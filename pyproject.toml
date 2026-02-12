@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trio-python"
+version = "0.1.0"
+description = "Python SDK for Trio - Turn live streams into AI data sources"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "MachineFi", email = "support@machinefi.com"}
+]
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Multimedia :: Video",
+]
+keywords = ["trio", "ai", "video", "streaming", "youtube", "live", "computer-vision"]
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/machinefi/trio-python"
+Documentation = "https://docs.machinefi.com"
+Repository = "https://github.com/machinefi/trio-python"
+Issues = "https://github.com/machinefi/trio-python/issues"
